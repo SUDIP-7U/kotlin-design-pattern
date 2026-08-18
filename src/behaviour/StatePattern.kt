@@ -1,11 +1,12 @@
 package behaviour
 
-// Define possible states
+
 sealed class UIState {
     object Loading : UIState()
     data class Success(val data: String) : UIState()
     data class Error(val message: String) : UIState()
 }
+
 
 // Context class
 class Screen {
@@ -20,7 +21,7 @@ class Screen {
     }
 }
 
-// Usage
+
 fun main() {
     val screen = Screen()
 
